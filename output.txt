@@ -1,0 +1,60 @@
+Darshan Kudur Lokesh 
+Canterbury, UK | 07587225133 | darshan151299@gmail.com | github.com/dar1512 
+ 
+PERSONAL STATEMENT 
+MSc Advanced Computer Science student at the 
+University of Kent with strong Java fundamentals, 
+hands‑on software development experience, and 
+interest in backend systems and document 
+processing. Experienced in debugging, unit testing, 
+and writing technical documentation. Comfortable 
+collaborating in small teams and supporting users 
+through clear communication. Actively use AI tools 
+to improve coding efficiency and testing workflows. 
+ 
+TECHNICAL SKILLS 
+• Java, SQL, JavaScript, HTML/CSS 
+• Git, Maven, JUnit, IntelliJ, VS Code 
+• OOP, Data Structures, REST APIs, Debugging 
+• Technical Documentation, AI‑assisted Testing 
+ 
+EDUCATION 
+University of Kent – MSc Advanced Computer 
+Science 
+Jan 2026 – Jan 2027 
+REVA University – B.Tech Information Science 
+CGPA: 8.04 | 2021 – 2024 
+ 
+ADDITIONAL 
+• AI tools for debugging & documentation 
+• Backend & Document Processing Interest 
+PROJECTS 
+ 
+PDF Analyzer Tool – Java, Maven, JUnit 
+• Extracts metadata, page count, and converts PDFs 
+to text/HTML. 
+• Implemented error handling for corrupted files. 
+• Unit testing with JUnit and dependency 
+management using Maven. 
+ 
+Support Ticket Management System – Java / 
+Spring Boot / MySQL 
+• CRUD‑based issue tracking system with priority & 
+status management. 
+• REST APIs tested using Postman. 
+• Search and filtering logic with structured database 
+schema. 
+ 
+EXPERIENCE 
+ 
+Java Intern – Xploria, Bengaluru 
+• Assisted in developing and debugging Java 
+components. 
+• Wrote internal technical documentation. 
+• Used Git for collaboration and version control. 
+ 
+Sales Assistant – Jwalamala Stores 
+• Communicated with customers and resolved 
+issues efficiently. 
+ 
+ 
